@@ -26,3 +26,4 @@ German (C1) · English (B2) · Russian (native) · Ukrainian (native)
 **Contact**
 📍 Chemnitz, Germany
 🔗 [GitHub](https://github.com/juzhoi)
+🔗 [LinkedIn](https://www.linkedin.com/in/stanislav-borsuk-533995319)
