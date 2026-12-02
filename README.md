@@ -8,6 +8,7 @@ Bachelor's student in Applied Computer Science (Software Development) at Hochsch
 - Frontend: TypeScript, Next.js
 - Databases: PostgreSQL
 - Tools: Git, GitHub, Maven, Docker, Docker Compose
+- AI-assisted development: Claude Code, Codex
 
 **Projects**
 
