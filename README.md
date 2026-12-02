@@ -18,7 +18,7 @@ Spring Boot, Spring Data JPA, PostgreSQL, Docker Compose. Reservation lifecycle 
 
 **Siemens Dashboard** — university software engineering project (team of 8)
 Analytics dashboard for feature repositories (readiness metrics, documentation quality). Python, FastAPI, Next.js, GitHub Issues and sprint board. My part: metrics engine and data model, including the calculation formulas, test scenarios with expected values, and the metric catalogue. I also wrote the AI-agent rules for the repository (review checklist, test rules, PR template).
-Commissioned by an industrial company.
+Commissioned by Siemens.
 
 **Languages**
 German (C1) · English (B2) · Russian (native) · Ukrainian (native)
